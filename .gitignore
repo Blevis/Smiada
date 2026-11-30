@@ -1,0 +1,6 @@
+execution_plan.md
+CLAUDE.md
+# scratch work never goes in the hand-in
+scratch_*.ipynb
+.ipynb_checkpoints/
+__pycache__/
