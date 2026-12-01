@@ -4,3 +4,6 @@ CLAUDE.md
 scratch_*.ipynb
 .ipynb_checkpoints/
 __pycache__/
+.venv/
+notebook_with_gjergj.ipynb
+gjergj_cells.py
