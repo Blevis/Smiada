@@ -4,3 +4,4 @@ CLAUDE.md
 scratch_*.ipynb
 .ipynb_checkpoints/
 __pycache__/
+.venv/
